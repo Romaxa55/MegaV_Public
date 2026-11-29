@@ -1,355 +1,140 @@
-<!-- banner -->
 <p align="center">
-  <img src="screenshots/banner.jpg" alt="MegaV VPN — бесплатный VPN с VLESS Reality, V2Ray, Xray, блокировкой рекламы и новостями" width="900" />
+  <img src="screenshots/ru/banner.jpg" alt="MegaV VPN — защищённое подключение одним касанием" width="900" />
 </p>
 
 <h1 align="center">MegaV VPN</h1>
 
 <p align="center">
-  <strong>Бесплатный VPN с VLESS Reality, V2Ray и Xray — приватность, шифрование и блокировка рекламы. Скачайте приложение и подключайтесь в один тап.</strong>
+  <strong>Быстрый и приватный VPN на ядре Xray: VLESS + Reality, VMess, Trojan, Shadowsocks.</strong><br/>
+  Подключение одним касанием, серверы в десятках стран проверяются круглосуточно.<br/>
+  Android · Android TV · iOS · macOS · Windows · Linux
 </p>
 
 <p align="center">
-  <a href="https://github.com/romaxa55/MegaV_Public/stargazers">
-    <img src="https://img.shields.io/github/stars/romaxa55/MegaV_Public?style=for-the-badge&color=FFD700&logo=github&label=Stars" alt="GitHub Stars" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru">
-    <img src="https://img.shields.io/badge/Google_Play-Скачать-3DDC84?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play" />
-  </a>
-  <a href="https://apps.apple.com/app/id6754278334">
-    <img src="https://img.shields.io/badge/App_Store-Скачать-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store" />
-  </a>
-  <img src="https://img.shields.io/badge/Платформы-Android%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows-blueviolet?style=for-the-badge" alt="Платформы" />
-  <a href="https://github.com/romaxa55/MegaV_Public/releases">
-    <img src="https://img.shields.io/github/v/release/romaxa55/MegaV_Public?style=for-the-badge&label=Версия&color=success" alt="Версия" />
-  </a>
-  <img src="https://img.shields.io/github/last-commit/romaxa55/MegaV_Public?style=for-the-badge&label=Обновлено&color=blue" alt="Последнее обновление" />
-  <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="Лицензия MIT" />
-  <img src="https://img.shields.io/badge/Языки-13+-orange?style=for-the-badge&logo=translate&logoColor=white" alt="13+ языков" />
-</p>
-
-<p align="center">
-  <strong>🌐 Язык:</strong>
+  <strong>Язык:</strong>
   <a href="README.md">English</a> •
-  <strong>Русский</strong> •
+  <a href="README_RU.md">Русский</a> •
   <a href="README_ZH.md">中文</a> •
   <a href="README_FA.md">فارسی</a>
 </p>
 
 <p align="center">
-  <a href="https://megav.app?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru">Сайт</a> •
-  <a href="https://t.me/MegaV_VPN">Telegram @MegaV_VPN</a> •
-  <a href="https://habr.com/ru/articles/862698/">Статья на Habr (199K просмотров)</a> •
-  <a href="https://github.com/romaxa55/world_ip_tv">IPTV-плейлисты</a>
+  <a href="https://github.com/Romaxa55/MegaV_Public/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Romaxa55/MegaV_Public?style=for-the-badge&label=%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F&color=success" alt="Последняя версия" />
+  </a>
+  <img src="https://img.shields.io/badge/%D0%9F%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC%D1%8B-Android%20%7C%20TV%20%7C%20iOS%20%7C%20macOS%20%7C%20Windows%20%7C%20Linux-blueviolet?style=for-the-badge" alt="Платформы" />
+  <img src="https://img.shields.io/badge/%D0%AF%D0%B7%D1%8B%D0%BA%D0%BE%D0%B2-49-orange?style=for-the-badge" alt="49 языков" />
+  <a href="https://github.com/Romaxa55/MegaV_Public/stargazers">
+    <img src="https://img.shields.io/github/stars/Romaxa55/MegaV_Public?style=for-the-badge&color=FFD700&logo=github&label=Stars" alt="Звёзды на GitHub" />
+  </a>
 </p>
 
----
-
-## Что такое MegaV VPN?
-
-**MegaV VPN — это бесплатный VPN с упором на приватность** для Android, iOS, macOS и Windows. Приложение работает на протоколах **VLESS Reality, VMess, Trojan, Shadowsocks и WireGuard**, использует **собственные серверы MegaV** с бесплатными **V2Ray / Xray конфигами от сообщества**, придерживается строгой политики **без логов** и включает встроенный **блокировщик рекламы**, **kill switch** и раздельное туннелирование.
-
-**Никакой ручной настройки.** Не нужно искать конфиги, копировать ссылки подписок или возиться с QR-кодами. **Скачайте приложение — MegaV настроится сам.** Просто установите, нажмите «Подключить» и пользуйтесь зашифрованным соединением.
-
-Кроме того, MegaV приносит встроенные **новости, интернет-радио и бесплатные IPTV-плейлисты** — без установки дополнительных приложений.
-
-<!-- PRIMARY DOWNLOAD CTA -->
 <p align="center">
   <a href="https://apps.apple.com/app/id6754278334">
-    <img src="https://img.shields.io/badge/⬇_App_Store-Скачать_MegaV_VPN-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" height="54" alt="Скачать MegaV VPN в App Store" />
+    <img src="https://img.shields.io/badge/App%20Store-iPhone%20%C2%B7%20iPad%20%C2%B7%20Mac-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" height="48" alt="MegaV VPN в App Store" />
   </a>
   &nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru">
-    <img src="https://img.shields.io/badge/⬇_Google_Play-Скачать_MegaV_VPN-3DDC84?style=for-the-badge&logo=google-play&logoColor=white&labelColor=000000" height="54" alt="Скачать MegaV VPN в Google Play" />
+    <img src="https://img.shields.io/badge/Google%20Play-%D0%A2%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%20%C2%B7%20%D0%BF%D0%BB%D0%B0%D0%BD%D1%88%D0%B5%D1%82%20%C2%B7%20TV-3DDC84?style=for-the-badge&logo=google-play&logoColor=white&labelColor=000000" height="48" alt="MegaV VPN в Google Play" />
   </a>
-</p>
-<p align="center">
+  <br/><br/>
   <a href="https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru">
-    <img src="https://img.shields.io/badge/⬇_Android_APK-Прямая_загрузка-FF6B35?style=for-the-badge&logo=android&logoColor=white&labelColor=000000" height="48" alt="Скачать MegaV APK напрямую" />
+    <img src="https://img.shields.io/badge/megav.app-APK%20%C2%B7%20Windows%20%C2%B7%20Linux-FF6B35?style=for-the-badge&logoColor=white&labelColor=000000" height="40" alt="Скачать MegaV VPN с megav.app" />
   </a>
-  &nbsp;
-  <a href="https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru">
-    <img src="https://img.shields.io/badge/⬇_Windows-Скачать_для_ПК-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=000000" height="48" alt="Скачать MegaV VPN для Windows" />
-  </a>
-</p>
-
-<p align="center">
-  ⏱️ <strong>бесплатные сеансы с ограничением по времени</strong> — без оплаты, карты и регистрации · 🆓 бесплатные серверы от сообщества внутри приложения · 💳 платные стабильные серверы для максимальной скорости
 </p>
 
 ---
 
-## Возможности
+## Что такое MegaV
 
-| Возможность | Подробности |
-|---|---|
-| ⚡ **Подключение в один тап** | Установил — нажал «Подключить». Приложение настраивается автоматически, без ручных конфигов |
-| 🔐 **VLESS Reality** | Современный протокол приватности на ядре Xray, шифрование TLS 1.3 |
-| 🛡️ **Шифрование AES-256** | Надёжное шифрование на каждом соединении |
-| 📵 **Строго без логов** | Нулевое логирование активности, серверы только в RAM |
-| 🚫 **Встроенный блокировщик рекламы** | Блокировка рекламы, трекеров и вредоносных доменов на уровне DNS |
-| ✂️ **Раздельное туннелирование** | Выбирайте, какие приложения идут через VPN |
-| ⚔️ **Kill Switch** | Интернет отключается, если VPN упал — никаких утечек |
-| 📰 **Встроенные новости** | Читайте мировые новости, не выходя из приложения |
-| 📻 **Встроенное радио** | Тысячи интернет-радиостанций |
-| 📺 **IPTV-плейлисты** | Бесплатные ТВ-каналы через M3U-плейлисты |
-| 🆓 **Бесплатные V2Ray-серверы** | V2Ray / Xray конфиги от сообщества, встроены прямо в приложение |
-| 🌍 **13+ языков** | EN, RU, ZH, ES, DE, FR, JA, KO, VI, AR, FA, IT, TR |
-| 🎨 **6 тем** | Светлая, тёмная и четыре цветовые схемы |
+MegaV VPN подключается одним касанием. Авторежим сам выбирает быстрый сервер, который работает прямо сейчас, или вы выбираете страну сами. Настраивать ничего не нужно: ни файлов конфигурации, ни ссылок для импорта.
 
----
+- **Серверы проверены, а не просто собраны в список.** Серверы в десятках стран перепроверяются круглосуточно; те, что перестали работать, сами исчезают из списка.
+- **Современные протоколы.** VLESS + Reality, VMess, Trojan и Shadowsocks на ядре Xray (и Hysteria 2 — везде, кроме устройств Apple): технологии, на которые полагаются опытные пользователи, в приложении для всех.
+- **На любом экране.** Телефоны, планшеты, Android TV и компьютеры. На телевизоре всё приложение управляется пультом, а пультом может стать ваш телефон.
 
-## Скачать MegaV VPN
+## Premium и бесплатный режим
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru">
-    <img src="https://img.shields.io/badge/Google_Play-Скачать_MegaV_VPN-3DDC84?style=for-the-badge&logo=google-play&logoColor=white&labelColor=000000" height="50" alt="Скачать в Google Play" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://apps.apple.com/app/id6754278334">
-    <img src="https://img.shields.io/badge/App_Store-Скачать_MegaV_VPN-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" height="50" alt="Скачать в App Store" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru">
-    <img src="https://img.shields.io/badge/APK-Прямая_загрузка-FF6B35?style=for-the-badge&logo=android&logoColor=white&labelColor=000000" height="50" alt="Скачать APK" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru">
-    <img src="https://img.shields.io/badge/Windows-Скачать_EXE-0078D6?style=for-the-badge&logo=windows&logoColor=white&labelColor=000000" height="50" alt="Скачать для Windows" />
-  </a>
-</p>
+MegaV — сервис по подписке.
 
-| Платформа | Где скачать |
-|---|---|
-| **Android** | [Google Play](https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru) · [APK напрямую](https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru) |
-| **iOS / iPadOS** | [App Store](https://apps.apple.com/app/id6754278334) |
-| **macOS** | [App Store](https://apps.apple.com/app/id6754278334) |
-| **Windows** | [Скачать с megav.app](https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru) |
+| | Бесплатный режим | MegaV Premium |
+|---|---|---|
+| Страны | набор бесплатных стран | все страны |
+| Длительность сеанса | сеансы ограничены по времени | без ограничений |
+| Аккаунт или карта | не нужны | подписка в приложении |
 
-> 🎁 Бесплатные серверы V2Ray / VLESS от сообщества прямо внутри приложения. Без регистрации, без ввода email — установил и подключился.
-
----
+Подписка из App Store или Google Play продлевается автоматически, пока вы её не отмените. Управлять ею можно в App Store на iPhone, iPad и Mac и в Google Play → Платежи и подписки на Android.
 
 ## Скриншоты
 
-<details>
-<summary>📱 iPhone</summary>
-<div align="center">
-<img src="screenshots/iphone_1.jpg" width="160" alt="MegaV VPN — бесплатный VPN, главный экран" />
-<img src="screenshots/iphone_2.jpg" width="160" alt="MegaV VPN — подключение VLESS Reality" />
-<img src="screenshots/iphone_3.jpg" width="160" alt="MegaV VPN — список бесплатных V2Ray серверов" />
-<img src="screenshots/iphone_4.jpg" width="160" alt="MegaV VPN — настройки приватности и kill switch" />
-<img src="screenshots/iphone_5.jpg" width="160" alt="MegaV VPN — блокировщик рекламы и новости" />
-<img src="screenshots/iphone_6.jpg" width="160" alt="MegaV VPN — интернет-радио и IPTV" />
-<img src="screenshots/iphone_7.jpg" width="160" alt="MegaV VPN — выбор темы и настройки" />
-</div>
-</details>
-
-<details>
-<summary>📟 iPad</summary>
-<div align="center">
-<img src="screenshots/ipad_1.jpg" width="220" alt="MegaV VPN на iPad — главный экран" />
-<img src="screenshots/ipad_2.jpg" width="220" alt="MegaV VPN на iPad — подключение" />
-<img src="screenshots/ipad_3.jpg" width="220" alt="MegaV VPN на iPad — серверы V2Ray / Xray" />
-<img src="screenshots/ipad_4.jpg" width="220" alt="MegaV VPN на iPad — настройки" />
-<img src="screenshots/ipad_5.jpg" width="220" alt="MegaV VPN на iPad — функции приватности" />
-<img src="screenshots/ipad_6.jpg" width="220" alt="MegaV VPN на iPad — IPTV и радио" />
-<img src="screenshots/ipad_7.jpg" width="220" alt="MegaV VPN на iPad — блокировщик рекламы" />
-</div>
-</details>
-
-<details>
-<summary>💻 macOS / Windows</summary>
-<div align="center">
-<img src="screenshots/desktop_1.png" width="320" alt="MegaV VPN для десктопа — главный экран" />
-<img src="screenshots/desktop_2.png" width="320" alt="MegaV VPN для десктопа — подключение VLESS Reality" />
-<img src="screenshots/desktop_3.png" width="320" alt="MegaV VPN для десктопа — серверы" />
-<img src="screenshots/desktop_4.png" width="320" alt="MegaV VPN для десктопа — настройки приватности" />
-<img src="screenshots/desktop_5.png" width="320" alt="MegaV VPN для десктопа — блокировщик рекламы" />
-</div>
-</details>
-
----
-
-## Почему MegaV? Конкуренты не успевают
-
-Большинство VPN построены на **OpenVPN** или **WireGuard**. MegaV использует **VLESS Reality** и собственную инфраструктуру серверов — и при этом приложение настраивается само.
-
-| | MegaV VPN | NordVPN | Surfshark | ProtonVPN |
-|---|:---:|:---:|:---:|:---:|
-| VLESS Reality | ✅ | ❌ | ❌ | ❌ |
-| Автонастройка без конфигов | ✅ | ✅ | ✅ | ✅ |
-| Встроенный блокировщик рекламы | ✅ | ✅ | ✅ | ✅ |
-| Встроенные новости и радио | ✅ | ❌ | ❌ | ❌ |
-| Бесплатный тариф | ✅ | ❌ | ❌ | ✅ Ограниченный |
-| Открытый код клиента | ✅ | ❌ | ❌ | ✅ |
-| Без логов | ✅ | ✅ | ✅ | ✅ |
-
 <p align="center">
-  <a href="https://apps.apple.com/app/id6754278334">
-    <img src="https://img.shields.io/badge/⬇_App_Store-Установить-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" height="46" alt="Установить MegaV VPN из App Store" />
-  </a>
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru">
-    <img src="https://img.shields.io/badge/⬇_Google_Play-Установить-3DDC84?style=for-the-badge&logo=google-play&logoColor=white&labelColor=000000" height="46" alt="Установить MegaV VPN из Google Play" />
-  </a>
+  <img src="screenshots/ru/phone-1.jpg" width="200" alt="MegaV VPN: подключено, кнопка питания и живая карта" />
+  <img src="screenshots/ru/phone-2.jpg" width="200" alt="MegaV VPN: серверы в десятках стран" />
+  <img src="screenshots/ru/phone-3.jpg" width="200" alt="MegaV VPN: раздельный туннель — какие приложения идут через VPN" />
+  <img src="screenshots/ru/phone-4.jpg" width="200" alt="MegaV VPN: темы оформления" />
 </p>
 
----
-
-## Серверы MegaV: бесплатно и платно
-
-MegaV — это **управляемый VPN-сервис с собственными серверами**, а не просто оболочка для чужих конфигов. Всё работает «из коробки»:
-
-- 🆓 **Бесплатные серверы от сообщества** — встроены прямо в приложение, без регистрации. Подключайтесь и пользуйтесь.
-- ⏱️ **Бесплатные сеансы** — с ограничением по времени, без оплаты, карты и регистрации.
-- 💳 **Платные стабильные серверы** — максимальная скорость и стабильность через In-App Purchase (App Store / Google Play).
-
-Приложение само выбирает оптимальный сервер и настраивает соединение. **Вам не нужно ничего настраивать вручную** — ни искать конфиги, ни копировать ссылки, ни сканировать QR-коды.
-
----
-
-## Поддерживаемые протоколы
-
-MegaV умеет работать со всеми основными современными прокси-протоколами — и выбирает их автоматически. Вам не нужно разбираться в протоколах: приложение само подбирает лучший для вашей сети.
-
-| Протокол | Скорость | Применение |
-|---|:---:|---|
-| **VLESS Reality** | 🚀 Самый быстрый | По умолчанию |
-| **VMess** | 🚀 Быстрый | Универсальный |
-| **Trojan** | 🚀 Быстрый | Работает поверх TLS |
-| **Shadowsocks** | ⚡ Быстрый | Лёгкий прокси |
-| **WireGuard** | 🚀 Самый быстрый | Максимальная скорость |
-
----
-
-## Приватность и безопасность
-
-- **Архитектура без логов** — мы не храним метки времени соединений, IP-адреса, DNS-запросы и какие-либо данные о трафике.
-- **Серверы только в RAM** — память серверов очищается при каждой перезагрузке. После выключения питания не остаётся никаких данных.
-- **Открытый код клиента** — код приложения доступен для аудита. Никаких скрытых бэкдоров.
-- **Без аккаунта** — пользуйтесь бесплатными серверами без регистрации и без указания email.
-- **Защита от утечек DNS** — все DNS-запросы разрешаются внутри зашифрованного туннеля.
-- **Защита от утечек IPv6** — IPv6 отключается внутри туннеля, чтобы исключить раскрытие личности.
-
----
-
-## Бесплатные V2Ray и IPTV
-
-### Бесплатные V2Ray / Xray серверы
-Бесплатные **серверы V2Ray / Xray от сообщества** встроены прямо в приложение и подключаются автоматически — регистрация не нужна, ручная настройка не нужна. Просто скачайте MegaV и нажмите «Подключить».
-
-### IPTV-плейлисты
-MegaV включает подобранные **бесплатные IPTV M3U-плейлисты** с каналами из 50+ стран. Смотрите ТВ со всего мира прямо в приложении.
-
-- Страница IPTV-плейлистов: [megav.app/iptv-playlists](https://megav.app/iptv-playlists)
-- Открытый IPTV-чекер: [github.com/romaxa55/world_ip_tv](https://github.com/romaxa55/world_ip_tv)
-
-> ⚠️ **Дисклеймер.** Бесплатные V2Ray / Xray серверы, доступные в приложении, предоставлены сообществом и предназначены для приватности и образовательных целей. Эти сторонние конфиги **не принадлежат MegaV, не управляются и не хостятся нами**. Используйте их на свой страх и риск и в соответствии с законодательством вашей страны. IPTV-плейлисты также собираются из открытых источников и не размещаются на наших серверах.
-
----
-
-## Частые вопросы (FAQ)
-
-**MegaV VPN бесплатный?**
-Да. В приложении есть бесплатные серверы от сообщества (без регистрации) и **бесплатные сеансы** с ограничением по времени — без оплаты, карты и регистрации. Платная подписка нужна только для максимальной скорости.
-
-**Нужно ли вручную настраивать конфиги или импортировать подписки?**
-Нет. MegaV — управляемое приложение, оно настраивается **автоматически**. Скачайте, установите и нажмите «Подключить» — никаких QR-кодов, ссылок подписок или ручных конфигов.
-
-**На каких платформах работает MegaV?**
-Android, iOS, iPadOS, macOS и Windows. [App Store](https://apps.apple.com/app/id6754278334), [Google Play](https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru), а также прямая загрузка APK и версии для Windows на [megav.app/download](https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru).
-
-**MegaV ведёт логи?**
-Нет. Строгая политика без логов: не хранятся IP-адреса, метки времени соединений, DNS-запросы и данные о трафике. Серверы работают только в RAM.
-
-**Какие протоколы поддерживает приложение?**
-VLESS Reality, VMess, Trojan, Shadowsocks и WireGuard. Приложение выбирает оптимальный протокол под вашу сеть автоматически.
-
 <p align="center">
-  <a href="https://apps.apple.com/app/id6754278334">
-    <img src="https://img.shields.io/badge/⬇_App_Store-Скачать_бесплатно-0D96F6?style=for-the-badge&logo=apple&logoColor=white&labelColor=000000" height="50" alt="Скачать MegaV VPN бесплатно в App Store" />
-  </a>
-  &nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru">
-    <img src="https://img.shields.io/badge/⬇_Google_Play-Скачать_бесплатно-3DDC84?style=for-the-badge&logo=google-play&logoColor=white&labelColor=000000" height="50" alt="Скачать MegaV VPN бесплатно в Google Play" />
-  </a>
+  <img src="screenshots/ru/tablet.jpg" width="420" alt="MegaV VPN на планшете" />
+  <img src="screenshots/ru/tv.jpg" width="420" alt="MegaV VPN на Android TV: телефон вместо пульта" />
 </p>
 
----
+## Возможности
 
-## О нас писали
+| | |
+|---|---|
+| **Одно касание** | Авторежим выбирает быстрый рабочий сервер; или выберите страну |
+| **Протоколы** | VLESS + Reality, VMess, Trojan, Shadowsocks (ядро Xray); Hysteria 2 на Android, Windows и Linux |
+| **Kill switch** | Если VPN отключился, трафик останавливается, а не идёт мимо него |
+| **Раздельный туннель** | Через VPN идут только выбранные вами приложения |
+| **Блокировка рекламы и трекеров** | Встроена, плюс приватный браузер |
+| **Android TV** | Управление пультом; отсканируйте код — и телефон станет пультом |
+| **Больше, чем VPN** | Интернет-радио со всего мира и персональная лента новостей |
+| **Темы** | Несколько вариантов оформления главного экрана |
+| **49 языков** | Приложение говорит на языке вашего устройства |
 
-- **Habr.com** — [статья о VLESS Reality и защите приватности с 199 000+ просмотров](https://habr.com/ru/articles/862698/)
-- **Telegram** — [@MegaV_VPN](https://t.me/MegaV_VPN), сообщество и канал проекта
+## Приватность
 
----
+- MegaV не записывает историю ваших посещений.
+- Список серверов, который скачивает приложение, зашифрован.
+- Подробнее: [Политика конфиденциальности](privacy-policy.md) · [Условия использования](terms-of-service.md) · [GDPR](gdpr-compliance.md)
 
-## Поставьте звезду ⭐
+## Скачать
 
-Если MegaV помог вам сохранить приватность или защитить данные — поставьте звезду репозиторию. Это поддерживает проект живым и бесплатным.
+| Платформа | Где |
+|---|---|
+| iPhone, iPad, Mac | [App Store](https://apps.apple.com/app/id6754278334) |
+| Android: телефон, планшет, TV | [Google Play](https://play.google.com/store/apps/details?id=com.megav.secure&referrer=utm_source%3Dgithub%26utm_medium%3Drepo_readme%26utm_campaign%3Dmegav_public_ru) · [APK](https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru) |
+| Windows | [megav.app/download](https://megav.app/download?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru) · [Релизы](https://github.com/Romaxa55/MegaV_Public/releases/latest) |
+| Linux (deb, rpm) | [Релизы](https://github.com/Romaxa55/MegaV_Public/releases/latest) |
 
-<p align="center">
-  <a href="https://github.com/romaxa55/MegaV_Public/stargazers">
-    <img src="https://img.shields.io/github/stars/romaxa55/MegaV_Public?style=for-the-badge&color=FFD700&logo=github" alt="Поставить звезду MegaV на GitHub" />
-  </a>
-</p>
+## Что это за репозиторий
 
-[![Star History Chart](https://api.star-history.com/svg?repos=romaxa55/MegaV_Public&type=Date)](https://star-history.com/#romaxa55/MegaV_Public&Date)
+Публичная часть приложения MegaV: сборки релизов (APK, Windows, Linux), манифесты обновлений и зашифрованные базы серверов, которые скачивает приложение. Базы предназначены только для приложения, пользоваться ими вручную нельзя. Исходный код приложения здесь не публикуется.
 
----
+## Вопросы и ответы
 
-## Доступные языки
+**MegaV бесплатный?**
+Нет, MegaV — сервис по подписке. Без подписки в приложении есть бесплатный режим: набор стран и сеансы, ограниченные по времени, без карты и регистрации. Premium открывает все страны без ограничений по времени.
 
-MegaV полностью переведён на **13 языков**, с поддержкой RTL для арабского и персидского:
+**Нужно что-то настраивать?**
+Нет. Установите, откройте, нажмите «Подключить».
 
-| Флаг | Язык | Код | Флаг | Язык | Код |
-|---|---|---|---|---|---|
-| 🇺🇸 | Английский | `en` | 🇷🇺 | Русский | `ru` |
-| 🇨🇳 | Китайский (упрощённый) | `zh` | 🇩🇪 | Немецкий | `de` |
-| 🇪🇸 | Испанский | `es` | 🇫🇷 | Французский | `fr` |
-| 🇯🇵 | Японский | `ja` | 🇰🇷 | Корейский | `ko` |
-| 🇻🇳 | Вьетнамский | `vi` | 🇸🇦 | Арабский | `ar` |
-| 🇮🇷 | Персидский (фарси) | `fa` | 🇮🇹 | Итальянский | `it` |
-| 🇹🇷 | Турецкий | `tr` | | | |
+**Какие платформы поддерживаются?**
+Android (телефоны, планшеты, Android TV), iOS, iPadOS, macOS, Windows и Linux.
 
-> Хотите добавить свой язык? Откройте issue или пришлите PR с файлом перевода.
+**Какие протоколы?**
+VLESS + Reality, VMess, Trojan и Shadowsocks на ядре Xray, а на Android, Windows и Linux ещё и Hysteria 2. Сервер и протокол приложение выбирает само.
 
----
+**Как отменить подписку?**
+В том магазине, где вы её оформили: App Store → Подписки или Google Play → Платежи и подписки.
 
-## Юридическая информация
+## Контакты
 
-- [Политика конфиденциальности](privacy-policy.md)
-- [Условия использования](terms-of-service.md)
-- [Соответствие GDPR](gdpr-compliance.md)
-- [Лицензия (MIT)](LICENSE)
-
----
-
-## Поддержка
-
-- **Email:** [support@megav.app](mailto:support@megav.app)
-- **Telegram:** [@MegaV_VPN](https://t.me/MegaV_VPN)
-- **Сайт:** [megav.app](https://megav.app?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru)
-
----
-
-## Ключевые слова
-
-`бесплатный vpn` · `vless reality` · `xray` · `v2ray` · `vmess` · `trojan` · `shadowsocks` · `wireguard` · `vpn без логов` · `блокировка рекламы` · `kill switch` · `раздельное туннелирование` · `бесплатный iptv` · `интернет-радио` · `open source vpn` · `android vpn` · `ios vpn` · `windows vpn`
-
----
+- Сайт: [megav.app](https://megav.app?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru)
+- Telegram: [@MegaV_VPN](https://t.me/MegaV_VPN)
+- Почта: support@megav.app
 
 ## Лицензия
 
-MIT © [MegaV Team](https://megav.app?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru)
-
----
-
-<p align="center">
-  Это публичный репозиторий с документацией и юридическими документами. Исходный код клиента публикуется отдельно.
-</p>
-
-<p align="center">
-  Сделано с ❤️ ради приватного интернета · <a href="https://megav.app?utm_source=github&utm_medium=repo_readme&utm_campaign=megav_public_ru">megav.app</a> · <a href="https://t.me/MegaV_VPN">@MegaV_VPN</a>
-</p>
+Документация в этом репозитории распространяется по [лицензии MIT](LICENSE). На само приложение она не распространяется.
