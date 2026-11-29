@@ -1,6 +1,6 @@
 # MegaV VPN
 
-> MegaV VPN is a subscription VPN app on the Xray core (VLESS + Reality, VMess, Trojan, Shadowsocks; Hysteria 2 outside Apple devices) for Android, Android TV, iOS, iPadOS, macOS, Windows and Linux. One tap to connect: auto mode picks a fast working server, servers in dozens of countries are re-tested around the clock. Without a subscription the app has a free mode (a set of countries, time-limited sessions); MegaV Premium unlocks every country with no session limits.
+> MegaV VPN is a subscription VPN app on the Xray core (VLESS + Reality, VMess, Trojan, Shadowsocks; Hysteria 2 outside Apple devices) for Android, Android TV, iOS, iPadOS, macOS, Windows and Linux. One tap to connect: auto mode picks a fast working server, servers in dozens of countries are re-tested around the clock. MegaV Premium opens every country with no session limits; subscribe in the app.
 
 This repository holds the public side of the app: release builds (APK, Windows, Linux deb/rpm), update manifests and the encrypted server databases the app downloads. It does not publish free VPN configs or subscription links, and the app's source code is not here.
 

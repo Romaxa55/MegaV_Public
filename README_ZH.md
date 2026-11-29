@@ -53,15 +53,9 @@ MegaV VPN 一键即可连接。自动模式会为你挑选当前可用的快速�
 - **现代协议。** 基于 Xray 内核的 VLESS + Reality、VMess、Trojan 和 Shadowsocks（Apple 设备以外还支持 Hysteria 2）：资深用户信赖的技术，人人都能用。
 - **适配所有屏幕。** 手机、平板、Android TV 和电脑。在电视上，整个应用都可以用遥控器操作，也可以把手机当遥控器。
 
-## Premium 与免费模式
+## 订阅
 
-MegaV 是订阅制服务。
-
-| | 免费模式 | MegaV Premium |
-|---|---|---|
-| 国家 | 部分免费国家 | 全部国家 |
-| 会话时长 | 限时会话 | 不限时 |
-| 账号或银行卡 | 不需要 | 在应用内订阅 |
+MegaV 是订阅制服务：MegaV Premium 解锁全部国家，不限时。可直接在应用内订阅。
 
 通过 App Store 或 Google Play 购买的订阅会自动续订，直到你取消。在 iPhone、iPad 和 Mac 上于 App Store 管理，在 Android 上于 Google Play → 付款和订阅 中管理。
 
@@ -115,7 +109,7 @@ MegaV 应用的公开部分：发布版本（APK、Windows、Linux）、更新�
 ## 常见问题
 
 **MegaV 免费吗？**
-不，MegaV 是订阅制服务。没有订阅时，应用提供免费模式：部分国家、限时会话，无需银行卡或注册。Premium 解锁全部国家，不限时。
+不。MegaV 是订阅制服务：Premium 解锁全部国家，不限时。可在应用内订阅。
 
 **需要做什么设置吗？**
 不需要。安装、打开、点击“连接”即可。

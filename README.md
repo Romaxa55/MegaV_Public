@@ -53,15 +53,9 @@ MegaV VPN connects you in one tap. Auto mode picks a fast server that works righ
 - **Modern protocols.** VLESS + Reality, VMess, Trojan and Shadowsocks on the Xray core (plus Hysteria 2 outside Apple devices): the technology power users rely on, in an app anyone can use.
 - **Every screen.** Phones, tablets, Android TV and desktops. On TV the whole app works with the remote, or your phone becomes the remote.
 
-## Premium and free mode
+## Subscription
 
-MegaV is a subscription service.
-
-| | Free mode | MegaV Premium |
-|---|---|---|
-| Countries | a set of free countries | every country |
-| Session length | time-limited sessions | no limits |
-| Account or card | not needed | subscription in the app |
+MegaV is a subscription service: MegaV Premium opens every country with no session limits. Subscribe right in the app.
 
 Subscriptions bought through the App Store or Google Play renew automatically until canceled. Manage them in the App Store on iPhone, iPad and Mac, and in Google Play → Payments & subscriptions on Android.
 
@@ -115,7 +109,7 @@ The public side of the MegaV app: release builds (APK, Windows, Linux), update m
 ## FAQ
 
 **Is MegaV free?**
-No, MegaV is a subscription service. Without a subscription the app has a free mode: a set of countries and time-limited sessions, no card or sign-up. Premium unlocks every country with no session limits.
+No. MegaV is a subscription service: Premium opens every country with no session limits. Subscribe in the app.
 
 **Do I need to set anything up?**
 No. Install, open, tap Connect.
