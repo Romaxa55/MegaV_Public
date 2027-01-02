@@ -1,0 +1,13 @@
+{
+  "version": "5.0.18",
+  "build": 40000040,
+  "url": "https://github.com/Romaxa55/MegaV_Public/releases/tag/v5.0.18",
+  "min": "4.0.0",
+  "signed": "eyJ2IjoxLCJwYWNrYWdlIjoibWVnYXYtdnBuIiwidmVyc2lvbiI6IjUuMC4xOCIsImJ1aWxkIjo0MDAwMDA0MCwibWluIjoiNC4wLjAiLCJpc3N1ZWQiOjE3OTgzMzkxNTAsInBhZ2UiOiJodHRwczovL2dpdGh1Yi5jb20vUm9tYXhhNTUvTWVnYVZfUHVibGljL3JlbGVhc2VzL3RhZy92NS4wLjE4IiwiZGViIjp7InVybCI6Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb21heGE1NS9NZWdhVl9QdWJsaWMvcmVsZWFzZXMvZG93bmxvYWQvdjUuMC4xOC9tZWdhdi12cG5fNS4wLjE4X2FtZDY0LmRlYiIsInNoYTI1NiI6ImYzOTEyN2U2YjM2YzllYTliNzhkNDllMDJkYTUzMWFlYmM3MzI3NDNhZjYzYzc5ZTQyN2Y4MTY5NzlkZjhjYTYiLCJzaXplIjo0Njk1MzM0NH0sInJwbSI6eyJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9tYXhhNTUvTWVnYVZfUHVibGljL3JlbGVhc2VzL2Rvd25sb2FkL3Y1LjAuMTgvbWVnYXYtdnBuLTUuMC4xOC0xLng4Nl82NC5ycG0iLCJzaGEyNTYiOiI3NDU5ZmRjNWY5YjhiNWY4MTBkNDEzNjY5NzI3Mzk2OWQwZDZlYTA3MTNhNDliZTA4NmJlMDYzZGExZDJmODY4Iiwic2l6ZSI6NTgzMTU0MjZ9fQ==",
+  "sigs": [
+    {
+      "key": "168976f5674f9957",
+      "sig": "YhQkNgrC0LP3yYvn0oCDO7JJxhsBH4PQqPWJjg63cudCspwiaFMPawk0ceSxZVo0zsgfnvqHGiZQQsYvwnvZAA=="
+    }
+  ]
+}

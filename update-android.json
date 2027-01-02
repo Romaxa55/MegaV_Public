@@ -1,0 +1,14 @@
+{
+  "version": "5.0.18",
+  "build": 50018400,
+  "url_armv7": "https://github.com/Romaxa55/MegaV_Public/releases/download/v5.0.18/MegaV-Stripe-5.0.18-armv7.apk",
+  "url": "https://github.com/Romaxa55/MegaV_Public/releases/download/v5.0.18/MegaV-Stripe-5.0.18.apk",
+  "min": "4.0.0",
+  "signed": "eyJ2IjoxLCJwYWNrYWdlIjoiY29tLm1lZ2F2LnNlY3VyZSIsInZlcnNpb24iOiI1LjAuMTgiLCJidWlsZCI6NTAwMTg0MDAsIm1pbiI6IjQuMC4wIiwiaXNzdWVkIjoxNzk4Mjk5NzgwLCJhcGsiOnsidXJsIjoiaHR0cHM6Ly9naXRodWIuY29tL1JvbWF4YTU1L01lZ2FWX1B1YmxpYy9yZWxlYXNlcy9kb3dubG9hZC92NS4wLjE4L01lZ2FWLVN0cmlwZS01LjAuMTguYXBrIiwic2hhMjU2IjoiN2MxMGJkZDQ3ZDhlNjA3NzYxMDk0YzhiNWFkMDRkODY2Y2JhNjdjNDg1ZWFkZjQ4OTE3MmUyNGQ1NmQ2M2FiOCIsInNpemUiOjExMDI1MTc4M30sImFwa19hcm12NyI6eyJ1cmwiOiJodHRwczovL2dpdGh1Yi5jb20vUm9tYXhhNTUvTWVnYVZfUHVibGljL3JlbGVhc2VzL2Rvd25sb2FkL3Y1LjAuMTgvTWVnYVYtU3RyaXBlLTUuMC4xOC1hcm12Ny5hcGsiLCJzaGEyNTYiOiIzYzFmNzdiNTcyYjZlY2YwYzA2ZDk1MzIzNTMxZTEyYTkxN2IxNmU3ODgyZGM4MTFjMGQ3ZmZmMmFkYzcyNTc3Iiwic2l6ZSI6ODE1MTgzODB9fQ==",
+  "sigs": [
+    {
+      "key": "168976f5674f9957",
+      "sig": "a/oUZNiLfO6/GFROFUePxGtXS7nYYT4iBsa/gCQRtQ4UIIngokRyWls8XmLFU75AngKWE0LNfaUpaKq9vNjvAQ=="
+    }
+  ]
+}
